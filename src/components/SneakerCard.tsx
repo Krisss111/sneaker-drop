@@ -71,6 +71,14 @@ export default function SneakerCard({ sneaker, featured = false }: SneakerCardPr
             </div>
           )}
 
+          {status === 'sold_out' && (
+            <div className="absolute inset-0 bg-void/70 flex items-center justify-center">
+              <span className="font-display text-4xl text-mist tracking-widest border-4 border-mist px-6 py-2 rotate-[-12deg]">
+                SOLD OUT
+              </span>
+            </div>
+          )}
+
           {status === 'live' && (
             <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-orange/30 to-transparent px-4 py-4">
               <div className="flex items-center gap-2 text-orange pulse-orange">
